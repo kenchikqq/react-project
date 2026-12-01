@@ -9,6 +9,10 @@ import FormingArrayKeys from "./40-FormingArrayKeys";
 import FormingArrayOfObjects from "./41-FormingArrayOfObjects";
 import FormingUniqueKeysId from "./42-FormingUniqueKeysId";
 import FormingTable from "./43-FormingTable";
+import InputOutput from "./57-InputOutput";
+import InputFunction from "./58-InputFunction";
+import InputSeveral from "./59-InputSeveral";
+import FormsData from "./60-FormsData";
 
 const App = () => {
   return <div>
@@ -23,6 +27,10 @@ const App = () => {
     <FormingArrayOfObjects />
     <FormingUniqueKeysId />
     <FormingTable />
+    <InputOutput />
+    <InputFunction />
+    <InputSeveral />
+    <FormsData />
   </div>
 }
 
