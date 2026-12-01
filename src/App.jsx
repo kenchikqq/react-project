@@ -21,6 +21,12 @@ import FormsRadio from "./68-FormsRadio";
 import FormsDefaultValues from "./69-FormsDefaultValues";
 import FormsArrayInputsBinding from "./70-FormsArrayInputsBinding";
 import FormsObjectInputsBinding from "./71-FormsObjectInputsBinding";
+import DataIntro from "./72-DataIntro";
+import DataArrayAdding from "./73-DataArrayAdding";
+import DataArrayOperations from "./74-DataArrayOperations";
+import DataObjectsArrayAdding from "./75-DataObjectsArrayAdding";
+import DataObjectsArrayOperations from "./76-DataObjectsArrayOperations";
+import DataShowing from "./77-DataShowing";
 
 const App = () => {
   return <div>
@@ -47,6 +53,12 @@ const App = () => {
     <FormsDefaultValues />
     <FormsArrayInputsBinding />
     <FormsObjectInputsBinding />
+    <DataIntro />
+    <DataArrayAdding />
+    <DataArrayOperations />
+    <DataObjectsArrayAdding />
+    <DataObjectsArrayOperations />
+    <DataShowing />
   </div>
 }
 
