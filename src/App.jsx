@@ -27,6 +27,14 @@ import DataArrayOperations from "./74-DataArrayOperations";
 import DataObjectsArrayAdding from "./75-DataObjectsArrayAdding";
 import DataObjectsArrayOperations from "./76-DataObjectsArrayOperations";
 import DataShowing from "./77-DataShowing";
+import ComponentsIntro from "./78-ComponentsIntro";
+import ComponentsUsing from "./79-ComponentsUsing";
+import ComponentsMultipleInstances from "./80-ComponentsMultipleInstances";
+import ComponentsProps from "./81-ComponentsProps";
+import ComponentsChild from "./82-ComponentsChild";
+import ComponentsChildArray from "./83-ComponentsChildArray";
+import ComponentsChildLoop from "./84-ComponentsChildLoop";
+import ComponentsPassingStates from "./85-ComponentsPassingStates";
 
 const App = () => {
   return <div>
@@ -59,6 +67,14 @@ const App = () => {
     <DataObjectsArrayAdding />
     <DataObjectsArrayOperations />
     <DataShowing />
+    <ComponentsIntro />
+    <ComponentsUsing />
+    <ComponentsMultipleInstances />
+    <ComponentsProps />
+    <ComponentsChild />
+    <ComponentsChildArray />
+    <ComponentsChildLoop />
+    <ComponentsPassingStates />
   </div>
 }
 
